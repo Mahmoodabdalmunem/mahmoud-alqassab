@@ -1,0 +1,8 @@
+{
+  "name": "محمود - AttendancePro",
+  "description": "نظام محمود السحابي لإدارة حضور الموظفين والرواتب والبصمة - mahmoud-company.com",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
